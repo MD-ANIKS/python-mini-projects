@@ -16,6 +16,10 @@ Play Rock, Paper, Scissors against the computer.
 ### 🔳 QR Code Generator
 Generate QR codes from text or URLs.
 
+### 🧮 Simple Calculator
+A command-line calculator with persistent file-based history logging (`history.txt`)
+
+
 ## 📚 Topics Practiced
 
 - Python Fundamentals
